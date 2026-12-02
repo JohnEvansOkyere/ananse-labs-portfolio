@@ -18,16 +18,25 @@ export default async function Writing() {
 
         <div className="lg:col-span-9">
           <ul className="border-b border-white/10">
-            {posts.map((post) => (
+            {posts.map((post, i) => (
               <li key={post.url}>
                 <a
                   href={post.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group grid grid-cols-[1fr_auto] items-start gap-x-4 border-t border-white/10 py-6 sm:grid-cols-[1fr_6rem_1.25rem] sm:gap-x-6 sm:py-7"
+                  className="group grid grid-cols-[1fr_auto] items-start gap-x-4 border-t border-white/10 py-6 sm:grid-cols-[2.5rem_1fr_6rem_1.25rem] sm:gap-x-6 sm:py-7"
                   aria-label={`${post.title} — read on Medium`}
                 >
+                  <span className="hidden pt-1.5 font-mono text-xs text-[#E74C3C] sm:block">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+
                   <div className="min-w-0">
+                    {i === 0 && (
+                      <span className="mb-2.5 inline-block rounded-full bg-[#E74C3C]/15 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-[#E74C3C]">
+                        Latest
+                      </span>
+                    )}
                     <h3 className="text-balance font-[var(--font-syne)] text-xl font-bold leading-tight tracking-[-0.025em] text-[#F7F4EF] transition-colors group-hover:text-white sm:text-2xl">
                       {post.title}
                     </h3>
@@ -53,7 +62,7 @@ export default async function Writing() {
 
                   <ArrowUpRight
                     size={20}
-                    className="mt-1 text-[#F7F4EF]/40 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#F7F4EF]"
+                    className="mt-1 text-[#F7F4EF]/40 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E74C3C]"
                   />
                 </a>
               </li>
