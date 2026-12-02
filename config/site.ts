@@ -8,6 +8,8 @@ export const siteConfig = {
   github: "https://github.com/JohnEvansOkyere",
   linkedin: "https://www.linkedin.com/in/john-evans-okyere/",
   twitter: "https://x.com/Ananselab",
+  mediumHandle: "@okyerevansjohn",
+  medium: "https://medium.com/@okyerevansjohn",
   calendly: "https://calendly.com/johnevansokyere/30min",
   whatsapp: "https://wa.me/233544954643",
   location: "Accra, Ghana",
@@ -19,6 +21,7 @@ export const siteConfig = {
 /* Root-relative so they also work from /work/[slug] case study pages. */
 export const navLinks = [
   { label: "Work", href: "/#work" },
+  { label: "Writing", href: "/#writing" },
   { label: "Mentorship", href: "/#mentorship" },
   { label: "About", href: "/#about" },
   { label: "Play", href: "/#play" },
@@ -31,6 +34,14 @@ export const contactLinks = [
   { label: "GitHub", href: siteConfig.github },
   { label: "X", href: siteConfig.twitter },
 ];
+
+/* Homepage Writing section. Posts come from Medium automatically (newest first).
+   `pinned` always appears; `hidden` never does. Both match the end of the post URL (its Medium id). */
+export const writing = {
+  count: 3,
+  pinned: ["eb86da178767"], // How I'd Build an AI Engineering Career From Scratch
+  hidden: ["2b9a12fa71b9"], // Ideas Aren't Cheap. Broke Founders Are Expensive.
+};
 
 export const facts = [
   { value: "10+", label: "systems shipped" },

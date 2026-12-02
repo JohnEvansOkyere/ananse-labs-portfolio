@@ -3,6 +3,7 @@ import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import WhatIDo from "@/components/sections/WhatIDo";
 import Work from "@/components/sections/Work";
+import Writing from "@/components/sections/Writing";
 import Play from "@/components/sections/Play";
 import Mentorship from "@/components/sections/Mentorship";
 import Testimonials from "@/components/sections/Testimonials";
@@ -17,6 +18,7 @@ export default function Home() {
         <Hero />
         <WhatIDo />
         <Work />
+        <Writing />
         <Mentorship />
         <Testimonials />
         <About />
